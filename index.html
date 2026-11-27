@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satisfy Lab Uploader</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 16px; line-height: 1.6; color: #1f1f1f; background: #fff; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  .sub { color: #5f5f5f; margin-top: 0; }
+  nav a { margin-right: 16px; }
+  footer { margin-top: 48px; font-size: 0.9rem; color: #5f5f5f; border-top: 1px solid #e0e0e0; padding-top: 16px; }
+</style>
+</head>
+<body>
+<h1>Satisfy Lab Uploader</h1>
+<p class="sub">A private publishing tool for the YouTube channel <a href="https://www.youtube.com/@satisfylabkr">Satisfy Lab KR (@satisfylabkr)</a></p>
+<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+
+<h2>What it does</h2>
+<p>Satisfy Lab Uploader is an internal tool used only by the owner of the Satisfy Lab KR channel. Once a week it:</p>
+<ol>
+  <li>Reads the public titles of recent popular ASMR Shorts through the YouTube Data API (<code>search.list</code>) to choose a general theme, such as jelly or ice.</li>
+  <li>Uploads one original AI-generated ASMR Short, made by the channel owner, to the owner's own channel (<code>videos.insert</code>). Each upload is marked as altered or synthetic content.</li>
+</ol>
+<p>It has no other users, no sign-up, and no public interface.</p>
+
+<h2>YouTube API Services</h2>
+<p>This tool uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's privacy practices are described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="https://www.youtube.com/@satisfylabkr">youtube.com/@satisfylabkr</a>
+</footer>
+</body>
+</html>
